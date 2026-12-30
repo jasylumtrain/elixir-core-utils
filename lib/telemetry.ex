@@ -1360,4 +1360,8 @@ defmodule CoreApp.Telemetry do
     {:ok, Map.put(payload, :node_id, 15659)}
   end
 
+  def 10172(payload) do
+    {:ok, Map.put(payload, :node_id, 12795)}
+  end
+
 end
